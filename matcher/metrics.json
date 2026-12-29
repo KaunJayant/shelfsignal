@@ -1,0 +1,583 @@
+{
+  "dataset": "Abt–Buy",
+  "source": "https://github.com/dedupeio/dedupe-examples/tree/48916bf09205756a2948a30ec0275ac2e394288d/record_linkage_example",
+  "seed": 42,
+  "top_k": 10,
+  "train": {
+    "pairs": 6519,
+    "positives": 651,
+    "negatives": 5868,
+    "left": 651,
+    "right": 656,
+    "retrieval_misses": 9,
+    "recall_at_10": 0.986175
+  },
+  "validation": {
+    "pairs": 2160,
+    "positives": 216,
+    "negatives": 1944,
+    "left": 216,
+    "right": 220,
+    "retrieval_misses": 0,
+    "recall_at_10": 1.0
+  },
+  "thresholds": {
+    "match": 0.74,
+    "review": 0.15
+  },
+  "jaccard_threshold": 0.32,
+  "validation_scores": {
+    "model": {
+      "tp": 153,
+      "fp": 4,
+      "fn": 63,
+      "tn": 1940,
+      "reviews": 56,
+      "review_positives": 34,
+      "precision": 0.974522,
+      "recall": 0.708333,
+      "f1": 0.820375
+    },
+    "baseline": {
+      "tp": 208,
+      "fp": 615,
+      "fn": 8,
+      "tn": 1329,
+      "reviews": 0,
+      "review_positives": 0,
+      "precision": 0.252734,
+      "recall": 0.962963,
+      "f1": 0.400385
+    },
+    "jaccard": {
+      "tp": 174,
+      "fp": 100,
+      "fn": 42,
+      "tn": 1844,
+      "reviews": 0,
+      "review_positives": 0,
+      "precision": 0.635036,
+      "recall": 0.805556,
+      "f1": 0.710204
+    }
+  },
+  "validation_curve": [
+    {
+      "cutoff": 5,
+      "tp": 182,
+      "fp": 43
+    },
+    {
+      "cutoff": 6,
+      "tp": 182,
+      "fp": 42
+    },
+    {
+      "cutoff": 7,
+      "tp": 180,
+      "fp": 39
+    },
+    {
+      "cutoff": 8,
+      "tp": 180,
+      "fp": 38
+    },
+    {
+      "cutoff": 9,
+      "tp": 177,
+      "fp": 29
+    },
+    {
+      "cutoff": 10,
+      "tp": 175,
+      "fp": 28
+    },
+    {
+      "cutoff": 11,
+      "tp": 175,
+      "fp": 27
+    },
+    {
+      "cutoff": 12,
+      "tp": 174,
+      "fp": 22
+    },
+    {
+      "cutoff": 13,
+      "tp": 174,
+      "fp": 18
+    },
+    {
+      "cutoff": 14,
+      "tp": 174,
+      "fp": 18
+    },
+    {
+      "cutoff": 15,
+      "tp": 174,
+      "fp": 17
+    },
+    {
+      "cutoff": 16,
+      "tp": 174,
+      "fp": 17
+    },
+    {
+      "cutoff": 17,
+      "tp": 174,
+      "fp": 17
+    },
+    {
+      "cutoff": 18,
+      "tp": 174,
+      "fp": 17
+    },
+    {
+      "cutoff": 19,
+      "tp": 174,
+      "fp": 17
+    },
+    {
+      "cutoff": 20,
+      "tp": 174,
+      "fp": 17
+    },
+    {
+      "cutoff": 21,
+      "tp": 174,
+      "fp": 17
+    },
+    {
+      "cutoff": 22,
+      "tp": 174,
+      "fp": 17
+    },
+    {
+      "cutoff": 23,
+      "tp": 174,
+      "fp": 17
+    },
+    {
+      "cutoff": 24,
+      "tp": 174,
+      "fp": 17
+    },
+    {
+      "cutoff": 25,
+      "tp": 173,
+      "fp": 17
+    },
+    {
+      "cutoff": 26,
+      "tp": 173,
+      "fp": 17
+    },
+    {
+      "cutoff": 27,
+      "tp": 172,
+      "fp": 15
+    },
+    {
+      "cutoff": 28,
+      "tp": 172,
+      "fp": 14
+    },
+    {
+      "cutoff": 29,
+      "tp": 172,
+      "fp": 14
+    },
+    {
+      "cutoff": 30,
+      "tp": 170,
+      "fp": 14
+    },
+    {
+      "cutoff": 31,
+      "tp": 170,
+      "fp": 14
+    },
+    {
+      "cutoff": 32,
+      "tp": 170,
+      "fp": 14
+    },
+    {
+      "cutoff": 33,
+      "tp": 169,
+      "fp": 14
+    },
+    {
+      "cutoff": 34,
+      "tp": 169,
+      "fp": 14
+    },
+    {
+      "cutoff": 35,
+      "tp": 169,
+      "fp": 14
+    },
+    {
+      "cutoff": 36,
+      "tp": 169,
+      "fp": 14
+    },
+    {
+      "cutoff": 37,
+      "tp": 169,
+      "fp": 14
+    },
+    {
+      "cutoff": 38,
+      "tp": 168,
+      "fp": 14
+    },
+    {
+      "cutoff": 39,
+      "tp": 168,
+      "fp": 14
+    },
+    {
+      "cutoff": 40,
+      "tp": 168,
+      "fp": 12
+    },
+    {
+      "cutoff": 41,
+      "tp": 166,
+      "fp": 12
+    },
+    {
+      "cutoff": 42,
+      "tp": 166,
+      "fp": 12
+    },
+    {
+      "cutoff": 43,
+      "tp": 166,
+      "fp": 12
+    },
+    {
+      "cutoff": 44,
+      "tp": 166,
+      "fp": 12
+    },
+    {
+      "cutoff": 45,
+      "tp": 166,
+      "fp": 12
+    },
+    {
+      "cutoff": 46,
+      "tp": 165,
+      "fp": 12
+    },
+    {
+      "cutoff": 47,
+      "tp": 165,
+      "fp": 12
+    },
+    {
+      "cutoff": 48,
+      "tp": 165,
+      "fp": 12
+    },
+    {
+      "cutoff": 49,
+      "tp": 165,
+      "fp": 12
+    },
+    {
+      "cutoff": 50,
+      "tp": 165,
+      "fp": 12
+    },
+    {
+      "cutoff": 51,
+      "tp": 164,
+      "fp": 12
+    },
+    {
+      "cutoff": 52,
+      "tp": 163,
+      "fp": 12
+    },
+    {
+      "cutoff": 53,
+      "tp": 163,
+      "fp": 12
+    },
+    {
+      "cutoff": 54,
+      "tp": 162,
+      "fp": 12
+    },
+    {
+      "cutoff": 55,
+      "tp": 162,
+      "fp": 12
+    },
+    {
+      "cutoff": 56,
+      "tp": 162,
+      "fp": 12
+    },
+    {
+      "cutoff": 57,
+      "tp": 162,
+      "fp": 12
+    },
+    {
+      "cutoff": 58,
+      "tp": 161,
+      "fp": 12
+    },
+    {
+      "cutoff": 59,
+      "tp": 161,
+      "fp": 12
+    },
+    {
+      "cutoff": 60,
+      "tp": 160,
+      "fp": 12
+    },
+    {
+      "cutoff": 61,
+      "tp": 160,
+      "fp": 12
+    },
+    {
+      "cutoff": 62,
+      "tp": 158,
+      "fp": 12
+    },
+    {
+      "cutoff": 63,
+      "tp": 158,
+      "fp": 12
+    },
+    {
+      "cutoff": 64,
+      "tp": 158,
+      "fp": 12
+    },
+    {
+      "cutoff": 65,
+      "tp": 158,
+      "fp": 12
+    },
+    {
+      "cutoff": 66,
+      "tp": 158,
+      "fp": 12
+    },
+    {
+      "cutoff": 67,
+      "tp": 158,
+      "fp": 12
+    },
+    {
+      "cutoff": 68,
+      "tp": 157,
+      "fp": 12
+    },
+    {
+      "cutoff": 69,
+      "tp": 157,
+      "fp": 12
+    },
+    {
+      "cutoff": 70,
+      "tp": 156,
+      "fp": 12
+    },
+    {
+      "cutoff": 71,
+      "tp": 156,
+      "fp": 12
+    },
+    {
+      "cutoff": 72,
+      "tp": 156,
+      "fp": 12
+    },
+    {
+      "cutoff": 73,
+      "tp": 156,
+      "fp": 12
+    },
+    {
+      "cutoff": 74,
+      "tp": 153,
+      "fp": 4
+    },
+    {
+      "cutoff": 75,
+      "tp": 152,
+      "fp": 4
+    },
+    {
+      "cutoff": 76,
+      "tp": 150,
+      "fp": 4
+    },
+    {
+      "cutoff": 77,
+      "tp": 150,
+      "fp": 4
+    },
+    {
+      "cutoff": 78,
+      "tp": 149,
+      "fp": 4
+    },
+    {
+      "cutoff": 79,
+      "tp": 147,
+      "fp": 4
+    },
+    {
+      "cutoff": 80,
+      "tp": 147,
+      "fp": 4
+    },
+    {
+      "cutoff": 81,
+      "tp": 145,
+      "fp": 2
+    },
+    {
+      "cutoff": 82,
+      "tp": 145,
+      "fp": 2
+    },
+    {
+      "cutoff": 83,
+      "tp": 143,
+      "fp": 1
+    },
+    {
+      "cutoff": 84,
+      "tp": 139,
+      "fp": 1
+    },
+    {
+      "cutoff": 85,
+      "tp": 136,
+      "fp": 1
+    },
+    {
+      "cutoff": 86,
+      "tp": 134,
+      "fp": 1
+    },
+    {
+      "cutoff": 87,
+      "tp": 133,
+      "fp": 1
+    },
+    {
+      "cutoff": 88,
+      "tp": 128,
+      "fp": 1
+    },
+    {
+      "cutoff": 89,
+      "tp": 128,
+      "fp": 1
+    },
+    {
+      "cutoff": 90,
+      "tp": 125,
+      "fp": 1
+    },
+    {
+      "cutoff": 91,
+      "tp": 125,
+      "fp": 1
+    },
+    {
+      "cutoff": 92,
+      "tp": 122,
+      "fp": 1
+    },
+    {
+      "cutoff": 93,
+      "tp": 117,
+      "fp": 1
+    },
+    {
+      "cutoff": 94,
+      "tp": 109,
+      "fp": 1
+    },
+    {
+      "cutoff": 95,
+      "tp": 97,
+      "fp": 1
+    },
+    {
+      "cutoff": 96,
+      "tp": 83,
+      "fp": 1
+    },
+    {
+      "cutoff": 97,
+      "tp": 66,
+      "fp": 1
+    },
+    {
+      "cutoff": 98,
+      "tp": 44,
+      "fp": 0
+    },
+    {
+      "cutoff": 99,
+      "tp": 16,
+      "fp": 0
+    }
+  ],
+  "test": {
+    "pairs": 2140,
+    "positives": 214,
+    "negatives": 1926,
+    "left": 214,
+    "right": 216,
+    "retrieval_misses": 0,
+    "recall_at_10": 1.0
+  },
+  "model": {
+    "tp": 147,
+    "fp": 3,
+    "fn": 67,
+    "tn": 1923,
+    "reviews": 75,
+    "review_positives": 45,
+    "precision": 0.98,
+    "recall": 0.686916,
+    "f1": 0.807692
+  },
+  "baseline": {
+    "tp": 207,
+    "fp": 602,
+    "fn": 7,
+    "tn": 1324,
+    "reviews": 0,
+    "review_positives": 0,
+    "precision": 0.255871,
+    "recall": 0.96729,
+    "f1": 0.404692
+  },
+  "jaccard": {
+    "tp": 166,
+    "fp": 98,
+    "fn": 48,
+    "tn": 1828,
+    "reviews": 0,
+    "review_positives": 0,
+    "precision": 0.628788,
+    "recall": 0.775701,
+    "f1": 0.694561
+  }
+}

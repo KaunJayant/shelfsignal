@@ -1,0 +1,19 @@
+{
+  "intercept": -4.99543977028814,
+  "weights": {
+    "token_jaccard": -0.5881901306919245,
+    "token_coverage": 2.308294044906522,
+    "character_dice": 2.6539890326664892,
+    "model_match": -0.45933178989090523,
+    "model_disjoint": -2.133003101632212,
+    "numeric_match": 1.7386267428651547,
+    "numeric_disjoint": -0.9746806564729793,
+    "code_containment": 3.235761096376692,
+    "brand_agreement": 0.929810280918734,
+    "long_digit_match": 0.2881003851582393
+  },
+  "thresholds": {
+    "match": 0.74,
+    "review": 0.15
+  }
+}

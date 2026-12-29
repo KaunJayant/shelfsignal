@@ -1,0 +1,2576 @@
+{
+  "wdc": {
+    "pairs": 4500,
+    "positives": 500,
+    "logistic": {
+      "tp": 127,
+      "fp": 61,
+      "fn": 373,
+      "tn": 3939,
+      "reviews": 568,
+      "review_positives": 207,
+      "precision": 0.675532,
+      "recall": 0.254,
+      "f1": 0.369186
+    },
+    "transformer": {
+      "tp": 248,
+      "fp": 302,
+      "fn": 252,
+      "tn": 3698,
+      "reviews": 518,
+      "review_positives": 133,
+      "precision": 0.450909,
+      "recall": 0.496,
+      "f1": 0.472381
+    },
+    "consensus": {
+      "tp": 122,
+      "fp": 59,
+      "fn": 378,
+      "tn": 3941,
+      "reviews": 927,
+      "review_positives": 273,
+      "precision": 0.674033,
+      "recall": 0.244,
+      "f1": 0.358297
+    }
+  },
+  "orange_juice": {
+    "forecasts": 430,
+    "mae": 0.064,
+    "baseline_mae": 0.0572,
+    "series": {
+      "1-CH": {
+        "status": "ready",
+        "count": 52,
+        "next_price": 1.75,
+        "method": "persistence",
+        "mae": 0.0311,
+        "baseline_mae": 0.024,
+        "horizon_seconds": 604800,
+        "evaluation_count": 45,
+        "message": "Use the latest price.",
+        "replay": [
+          {
+            "week": 237,
+            "method": "median",
+            "error": -6.0,
+            "naive": 0.0
+          },
+          {
+            "week": 238,
+            "method": "median",
+            "error": -6.0,
+            "naive": 0.0
+          },
+          {
+            "week": 239,
+            "method": "trend",
+            "error": 1.0,
+            "naive": 0.0
+          },
+          {
+            "week": 240,
+            "method": "trend",
+            "error": 2.0,
+            "naive": 0.0
+          },
+          {
+            "week": 241,
+            "method": "trend",
+            "error": -11.0,
+            "naive": -11.0
+          },
+          {
+            "week": 242,
+            "method": "trend",
+            "error": -6.0,
+            "naive": 0.0
+          },
+          {
+            "week": 243,
+            "method": "trend",
+            "error": -11.0,
+            "naive": 0.0
+          },
+          {
+            "week": 244,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 245,
+            "method": "persistence",
+            "error": 17.0,
+            "naive": 17.0
+          },
+          {
+            "week": 246,
+            "method": "persistence",
+            "error": -17.0,
+            "naive": -17.0
+          },
+          {
+            "week": 247,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 248,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 249,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 250,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 251,
+            "method": "persistence",
+            "error": 10.0,
+            "naive": 10.0
+          },
+          {
+            "week": 252,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 253,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 254,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 255,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 256,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 257,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 258,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 259,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 260,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 261,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 262,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 263,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 264,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 265,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 266,
+            "method": "persistence",
+            "error": -10.0,
+            "naive": -10.0
+          },
+          {
+            "week": 267,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 268,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 269,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 270,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 271,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 272,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 273,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 274,
+            "method": "persistence",
+            "error": -10.0,
+            "naive": -10.0
+          },
+          {
+            "week": 275,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 276,
+            "method": "persistence",
+            "error": -3.0,
+            "naive": -3.0
+          },
+          {
+            "week": 277,
+            "method": "persistence",
+            "error": 24.0,
+            "naive": 24.0
+          },
+          {
+            "week": 278,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          }
+        ]
+      },
+      "1-MM": {
+        "status": "ready",
+        "count": 52,
+        "next_price": 2.13,
+        "method": "persistence",
+        "mae": 0.1133,
+        "baseline_mae": 0.1133,
+        "horizon_seconds": 604800,
+        "evaluation_count": 45,
+        "message": "Use the latest price.",
+        "replay": [
+          {
+            "week": 237,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 238,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 239,
+            "method": "persistence",
+            "error": 30.0,
+            "naive": 30.0
+          },
+          {
+            "week": 240,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 241,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 242,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 243,
+            "method": "persistence",
+            "error": 50.0,
+            "naive": 50.0
+          },
+          {
+            "week": 244,
+            "method": "persistence",
+            "error": -90.0,
+            "naive": -90.0
+          },
+          {
+            "week": 245,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 246,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 247,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 248,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 249,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 250,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 251,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 252,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 253,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 254,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 255,
+            "method": "persistence",
+            "error": -9.0,
+            "naive": -9.0
+          },
+          {
+            "week": 256,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 257,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 258,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 259,
+            "method": "persistence",
+            "error": 39.0,
+            "naive": 39.0
+          },
+          {
+            "week": 260,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 261,
+            "method": "persistence",
+            "error": -20.0,
+            "naive": -20.0
+          },
+          {
+            "week": 262,
+            "method": "persistence",
+            "error": 40.0,
+            "naive": 40.0
+          },
+          {
+            "week": 263,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 264,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 265,
+            "method": "persistence",
+            "error": -30.0,
+            "naive": -30.0
+          },
+          {
+            "week": 266,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 267,
+            "method": "persistence",
+            "error": 10.0,
+            "naive": 10.0
+          },
+          {
+            "week": 268,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 269,
+            "method": "persistence",
+            "error": -39.0,
+            "naive": -39.0
+          },
+          {
+            "week": 270,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 271,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 272,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 273,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 274,
+            "method": "persistence",
+            "error": 79.0,
+            "naive": 79.0
+          },
+          {
+            "week": 275,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 276,
+            "method": "persistence",
+            "error": -74.0,
+            "naive": -74.0
+          },
+          {
+            "week": 277,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 278,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          }
+        ]
+      },
+      "2-CH": {
+        "status": "ready",
+        "count": 51,
+        "next_price": 1.99,
+        "method": "persistence",
+        "mae": 0.0225,
+        "baseline_mae": 0.02,
+        "horizon_seconds": 604800,
+        "evaluation_count": 44,
+        "message": "Use the latest price.",
+        "replay": [
+          {
+            "week": 238,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 239,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 240,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 241,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 242,
+            "method": "persistence",
+            "error": 16.0,
+            "naive": 16.0
+          },
+          {
+            "week": 243,
+            "method": "persistence",
+            "error": -27.0,
+            "naive": -27.0
+          },
+          {
+            "week": 244,
+            "method": "trend",
+            "error": -11.0,
+            "naive": 0.0
+          },
+          {
+            "week": 245,
+            "method": "persistence",
+            "error": -3.0,
+            "naive": -3.0
+          },
+          {
+            "week": 246,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 247,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 248,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 249,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 250,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 251,
+            "method": "persistence",
+            "error": 13.0,
+            "naive": 13.0
+          },
+          {
+            "week": 252,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 253,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 254,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 255,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 256,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 257,
+            "method": "persistence",
+            "error": -10.0,
+            "naive": -10.0
+          },
+          {
+            "week": 258,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 259,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 260,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 261,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 262,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 263,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 264,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 265,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 266,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 267,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 268,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 269,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 270,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 271,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 272,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 273,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 274,
+            "method": "persistence",
+            "error": -10.0,
+            "naive": -10.0
+          },
+          {
+            "week": 275,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 276,
+            "method": "persistence",
+            "error": -3.0,
+            "naive": -3.0
+          },
+          {
+            "week": 277,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 278,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          }
+        ]
+      },
+      "2-MM": {
+        "status": "ready",
+        "count": 51,
+        "next_price": 2.12,
+        "method": "median",
+        "mae": 0.1448,
+        "baseline_mae": 0.1316,
+        "horizon_seconds": 604800,
+        "evaluation_count": 44,
+        "message": "Use the median of the last seven prices.",
+        "replay": [
+          {
+            "week": 238,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 239,
+            "method": "persistence",
+            "error": 30.0,
+            "naive": 30.0
+          },
+          {
+            "week": 240,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 241,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 242,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 243,
+            "method": "persistence",
+            "error": -40.0,
+            "naive": -40.0
+          },
+          {
+            "week": 244,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 245,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 246,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 247,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 248,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 249,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 250,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 251,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 252,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 253,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 254,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 255,
+            "method": "persistence",
+            "error": -9.0,
+            "naive": -9.0
+          },
+          {
+            "week": 256,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 257,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 258,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 259,
+            "method": "persistence",
+            "error": 40.0,
+            "naive": 40.0
+          },
+          {
+            "week": 260,
+            "method": "persistence",
+            "error": 30.0,
+            "naive": 30.0
+          },
+          {
+            "week": 261,
+            "method": "persistence",
+            "error": -70.0,
+            "naive": -70.0
+          },
+          {
+            "week": 262,
+            "method": "persistence",
+            "error": 60.0,
+            "naive": 60.0
+          },
+          {
+            "week": 263,
+            "method": "persistence",
+            "error": -60.0,
+            "naive": -60.0
+          },
+          {
+            "week": 264,
+            "method": "median",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 265,
+            "method": "median",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 266,
+            "method": "median",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 267,
+            "method": "median",
+            "error": 40.0,
+            "naive": 40.0
+          },
+          {
+            "week": 268,
+            "method": "median",
+            "error": 0.0,
+            "naive": -40.0
+          },
+          {
+            "week": 269,
+            "method": "median",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 270,
+            "method": "median",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 271,
+            "method": "median",
+            "error": 6.0,
+            "naive": 6.0
+          },
+          {
+            "week": 272,
+            "method": "median",
+            "error": 6.0,
+            "naive": 0.0
+          },
+          {
+            "week": 273,
+            "method": "median",
+            "error": 6.0,
+            "naive": 0.0
+          },
+          {
+            "week": 274,
+            "method": "median",
+            "error": 74.0,
+            "naive": 74.0
+          },
+          {
+            "week": 275,
+            "method": "median",
+            "error": 74.0,
+            "naive": 0.0
+          },
+          {
+            "week": 276,
+            "method": "persistence",
+            "error": -80.0,
+            "naive": -80.0
+          },
+          {
+            "week": 277,
+            "method": "median",
+            "error": -6.0,
+            "naive": 0.0
+          },
+          {
+            "week": 278,
+            "method": "median",
+            "error": -6.0,
+            "naive": 0.0
+          }
+        ]
+      },
+      "3-CH": {
+        "status": "ready",
+        "count": 52,
+        "next_price": 1.89,
+        "method": "persistence",
+        "mae": 0.0156,
+        "baseline_mae": 0.0156,
+        "horizon_seconds": 604800,
+        "evaluation_count": 45,
+        "message": "Use the latest price.",
+        "replay": [
+          {
+            "week": 237,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 238,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 239,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 240,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 241,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 242,
+            "method": "persistence",
+            "error": -20.0,
+            "naive": -20.0
+          },
+          {
+            "week": 243,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 244,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 245,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 246,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 247,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 248,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 249,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 250,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 251,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 252,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 253,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 254,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 255,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 256,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 257,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 258,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 259,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 260,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 261,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 262,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 263,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 264,
+            "method": "persistence",
+            "error": 10.0,
+            "naive": 10.0
+          },
+          {
+            "week": 265,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 266,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 267,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 268,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 269,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 270,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 271,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 272,
+            "method": "persistence",
+            "error": -10.0,
+            "naive": -10.0
+          },
+          {
+            "week": 273,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 274,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 275,
+            "method": "persistence",
+            "error": -10.0,
+            "naive": -10.0
+          },
+          {
+            "week": 276,
+            "method": "persistence",
+            "error": 20.0,
+            "naive": 20.0
+          },
+          {
+            "week": 277,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 278,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          }
+        ]
+      },
+      "3-MM": {
+        "status": "ready",
+        "count": 52,
+        "next_price": 2.09,
+        "method": "persistence",
+        "mae": 0.0533,
+        "baseline_mae": 0.0444,
+        "horizon_seconds": 604800,
+        "evaluation_count": 45,
+        "message": "Use the latest price.",
+        "replay": [
+          {
+            "week": 237,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 238,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 239,
+            "method": "persistence",
+            "error": -14.0,
+            "naive": -14.0
+          },
+          {
+            "week": 240,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 241,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 242,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 243,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 244,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 245,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 246,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 247,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 248,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 249,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 250,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 251,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 252,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 253,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 254,
+            "method": "persistence",
+            "error": -6.0,
+            "naive": -6.0
+          },
+          {
+            "week": 255,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 256,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 257,
+            "method": "persistence",
+            "error": 40.0,
+            "naive": 40.0
+          },
+          {
+            "week": 258,
+            "method": "persistence",
+            "error": -40.0,
+            "naive": -40.0
+          },
+          {
+            "week": 259,
+            "method": "median",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 260,
+            "method": "median",
+            "error": 20.0,
+            "naive": 20.0
+          },
+          {
+            "week": 261,
+            "method": "median",
+            "error": 20.0,
+            "naive": 0.0
+          },
+          {
+            "week": 262,
+            "method": "median",
+            "error": 20.0,
+            "naive": 0.0
+          },
+          {
+            "week": 263,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 264,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 265,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 266,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 267,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 268,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 269,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 270,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 271,
+            "method": "persistence",
+            "error": 40.0,
+            "naive": 40.0
+          },
+          {
+            "week": 272,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 273,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 274,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 275,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 276,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 277,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 278,
+            "method": "persistence",
+            "error": -40.0,
+            "naive": -40.0
+          }
+        ]
+      },
+      "4-CH": {
+        "status": "ready",
+        "count": 46,
+        "next_price": 1.89,
+        "method": "persistence",
+        "mae": 0.0179,
+        "baseline_mae": 0.0179,
+        "horizon_seconds": 604800,
+        "evaluation_count": 39,
+        "message": "Use the latest price.",
+        "replay": [
+          {
+            "week": 239,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 240,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 242,
+            "method": "persistence",
+            "error": -20.0,
+            "naive": -20.0
+          },
+          {
+            "week": 243,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 244,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 245,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 246,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 247,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 248,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 249,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 251,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 252,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 254,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 255,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 256,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 257,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 258,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 259,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 260,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 261,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 262,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 263,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 264,
+            "method": "persistence",
+            "error": 10.0,
+            "naive": 10.0
+          },
+          {
+            "week": 265,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 266,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 267,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 269,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 270,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 271,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 272,
+            "method": "persistence",
+            "error": -10.0,
+            "naive": -10.0
+          },
+          {
+            "week": 273,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 274,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 275,
+            "method": "persistence",
+            "error": -10.0,
+            "naive": -10.0
+          },
+          {
+            "week": 276,
+            "method": "persistence",
+            "error": 20.0,
+            "naive": 20.0
+          },
+          {
+            "week": 277,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 278,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          }
+        ]
+      },
+      "4-MM": {
+        "status": "ready",
+        "count": 46,
+        "next_price": 2.09,
+        "method": "persistence",
+        "mae": 0.0615,
+        "baseline_mae": 0.0513,
+        "horizon_seconds": 604800,
+        "evaluation_count": 39,
+        "message": "Use the latest price.",
+        "replay": [
+          {
+            "week": 239,
+            "method": "persistence",
+            "error": -14.0,
+            "naive": -14.0
+          },
+          {
+            "week": 240,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 242,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 243,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 244,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 245,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 246,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 247,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 248,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 249,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 251,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 252,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 254,
+            "method": "persistence",
+            "error": -6.0,
+            "naive": -6.0
+          },
+          {
+            "week": 255,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 256,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 257,
+            "method": "persistence",
+            "error": 40.0,
+            "naive": 40.0
+          },
+          {
+            "week": 258,
+            "method": "persistence",
+            "error": -40.0,
+            "naive": -40.0
+          },
+          {
+            "week": 259,
+            "method": "median",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 260,
+            "method": "median",
+            "error": 20.0,
+            "naive": 20.0
+          },
+          {
+            "week": 261,
+            "method": "median",
+            "error": 20.0,
+            "naive": 0.0
+          },
+          {
+            "week": 262,
+            "method": "median",
+            "error": 20.0,
+            "naive": 0.0
+          },
+          {
+            "week": 263,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 264,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 265,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 266,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 267,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 269,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 270,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 271,
+            "method": "persistence",
+            "error": 40.0,
+            "naive": 40.0
+          },
+          {
+            "week": 272,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 273,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 274,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 275,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 276,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 277,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 278,
+            "method": "persistence",
+            "error": -40.0,
+            "naive": -40.0
+          }
+        ]
+      },
+      "7-CH": {
+        "status": "ready",
+        "count": 49,
+        "next_price": 1.86,
+        "method": "median",
+        "mae": 0.0888,
+        "baseline_mae": 0.0888,
+        "horizon_seconds": 604800,
+        "evaluation_count": 42,
+        "message": "Use the median of the last seven prices.",
+        "replay": [
+          {
+            "week": 237,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 238,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 239,
+            "method": "persistence",
+            "error": -4.0,
+            "naive": -4.0
+          },
+          {
+            "week": 240,
+            "method": "persistence",
+            "error": -7.0,
+            "naive": -7.0
+          },
+          {
+            "week": 241,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 242,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 243,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 244,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 245,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 246,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 250,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 251,
+            "method": "persistence",
+            "error": 10.0,
+            "naive": 10.0
+          },
+          {
+            "week": 252,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 253,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 254,
+            "method": "persistence",
+            "error": -10.0,
+            "naive": -10.0
+          },
+          {
+            "week": 255,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 256,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 257,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 258,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 259,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 260,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 261,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 262,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 263,
+            "method": "persistence",
+            "error": 27.0,
+            "naive": 27.0
+          },
+          {
+            "week": 264,
+            "method": "persistence",
+            "error": 10.0,
+            "naive": 10.0
+          },
+          {
+            "week": 265,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 266,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 267,
+            "method": "persistence",
+            "error": -37.0,
+            "naive": -37.0
+          },
+          {
+            "week": 268,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 269,
+            "method": "persistence",
+            "error": 27.0,
+            "naive": 27.0
+          },
+          {
+            "week": 270,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 271,
+            "method": "persistence",
+            "error": -27.0,
+            "naive": -27.0
+          },
+          {
+            "week": 272,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 273,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 274,
+            "method": "persistence",
+            "error": 47.0,
+            "naive": 47.0
+          },
+          {
+            "week": 275,
+            "method": "persistence",
+            "error": -60.0,
+            "naive": -60.0
+          },
+          {
+            "week": 276,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 277,
+            "method": "persistence",
+            "error": 50.0,
+            "naive": 50.0
+          },
+          {
+            "week": 278,
+            "method": "persistence",
+            "error": -57.0,
+            "naive": -57.0
+          }
+        ]
+      },
+      "7-MM": {
+        "status": "ready",
+        "count": 49,
+        "next_price": 2.13,
+        "method": "persistence",
+        "mae": 0.089,
+        "baseline_mae": 0.0619,
+        "horizon_seconds": 604800,
+        "evaluation_count": 42,
+        "message": "Use the latest price.",
+        "replay": [
+          {
+            "week": 237,
+            "method": "median",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 238,
+            "method": "median",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 239,
+            "method": "median",
+            "error": -50.0,
+            "naive": -50.0
+          },
+          {
+            "week": 240,
+            "method": "median",
+            "error": -50.0,
+            "naive": 0.0
+          },
+          {
+            "week": 241,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 242,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 243,
+            "method": "persistence",
+            "error": 20.0,
+            "naive": 20.0
+          },
+          {
+            "week": 244,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 245,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 246,
+            "method": "persistence",
+            "error": -20.0,
+            "naive": -20.0
+          },
+          {
+            "week": 250,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 251,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 252,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 253,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 254,
+            "method": "persistence",
+            "error": -9.0,
+            "naive": -9.0
+          },
+          {
+            "week": 255,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 256,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 257,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 258,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 259,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 260,
+            "method": "persistence",
+            "error": 29.0,
+            "naive": 29.0
+          },
+          {
+            "week": 261,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 262,
+            "method": "persistence",
+            "error": -24.0,
+            "naive": -24.0
+          },
+          {
+            "week": 263,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 264,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 265,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 266,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 267,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 268,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 269,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 270,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 271,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 272,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 273,
+            "method": "persistence",
+            "error": 54.0,
+            "naive": 54.0
+          },
+          {
+            "week": 274,
+            "method": "trend",
+            "error": 54.0,
+            "naive": 0.0
+          },
+          {
+            "week": 275,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 276,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          },
+          {
+            "week": 277,
+            "method": "persistence",
+            "error": -54.0,
+            "naive": -54.0
+          },
+          {
+            "week": 278,
+            "method": "persistence",
+            "error": 0.0,
+            "naive": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Title Transformer",
+  "dataset": "Abt–Buy",
+  "source": "https://github.com/dedupeio/dedupe-examples/tree/48916bf09205756a2948a30ec0275ac2e394288d/record_linkage_example",
+  "seed": 42,
+  "top_k": 10,
+  "epochs": 10,
+  "heads": 2,
+  "width": 16,
+  "parameters": 2481,
+  "train": {
+    "pairs": 6519,
+    "positives": 651,
+    "negatives": 5868,
+    "left": 651,
+    "right": 656,
+    "retrieval_misses": 9,
+    "recall_at_10": 0.986175
+  },
+  "validation": {
+    "pairs": 2160,
+    "positives": 216,
+    "negatives": 1944,
+    "left": 216,
+    "right": 220,
+    "retrieval_misses": 0,
+    "recall_at_10": 1.0
+  },
+  "thresholds": {
+    "match": 0.74,
+    "review": 0.15
+  },
+  "validation_scores": {
+    "tp": 161,
+    "fp": 3,
+    "fn": 55,
+    "tn": 1941,
+    "reviews": 47,
+    "review_positives": 30,
+    "precision": 0.981707,
+    "recall": 0.74537,
+    "f1": 0.847368
+  },
+  "test": {
+    "pairs": 2140,
+    "positives": 214,
+    "negatives": 1926,
+    "left": 214,
+    "right": 216,
+    "retrieval_misses": 0,
+    "recall_at_10": 1.0
+  },
+  "model": {
+    "tp": 161,
+    "fp": 3,
+    "fn": 53,
+    "tn": 1923,
+    "reviews": 73,
+    "review_positives": 36,
+    "precision": 0.981707,
+    "recall": 0.752336,
+    "f1": 0.851852
+  }
+}

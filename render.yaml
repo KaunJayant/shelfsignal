@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: shelfsignal
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PUBLIC_DEMO
+        value: "1"
+      - key: PYTHON_VERSION
+        value: 3.13.5

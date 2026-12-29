@@ -1,0 +1,56 @@
+{
+  "gold": {
+    "products": 500,
+    "pairs": 4500,
+    "positives": 500,
+    "transformer": {
+      "tp": 280,
+      "fp": 220,
+      "fn": 220,
+      "tn": 3780,
+      "reviews": 872,
+      "review_positives": 156,
+      "precision": 0.56,
+      "recall": 0.56,
+      "f1": 0.56
+    },
+    "weblink": {
+      "tp": 315,
+      "fp": 161,
+      "fn": 185,
+      "tn": 3839,
+      "reviews": 930,
+      "review_positives": 151,
+      "precision": 0.661765,
+      "recall": 0.63,
+      "f1": 0.645492
+    }
+  },
+  "extra": {
+    "products": 250,
+    "pairs": 1569,
+    "positives": 250,
+    "transformer": {
+      "tp": 133,
+      "fp": 105,
+      "fn": 117,
+      "tn": 1214,
+      "reviews": 378,
+      "review_positives": 86,
+      "precision": 0.558824,
+      "recall": 0.532,
+      "f1": 0.545082
+    },
+    "weblink": {
+      "tp": 155,
+      "fp": 91,
+      "fn": 95,
+      "tn": 1228,
+      "reviews": 348,
+      "review_positives": 68,
+      "precision": 0.630081,
+      "recall": 0.62,
+      "f1": 0.625
+    }
+  }
+}

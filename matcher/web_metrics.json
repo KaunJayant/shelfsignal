@@ -1,0 +1,28 @@
+{
+  "train": 19835,
+  "validation": 4500,
+  "test": 4500,
+  "threshold": 0.55,
+  "validation_scores": {
+    "tp": 295,
+    "fp": 263,
+    "fn": 205,
+    "tn": 3737,
+    "reviews": 837,
+    "review_positives": 136,
+    "precision": 0.528674,
+    "recall": 0.59,
+    "f1": 0.557656
+  },
+  "model": {
+    "tp": 280,
+    "fp": 220,
+    "fn": 220,
+    "tn": 3780,
+    "reviews": 872,
+    "review_positives": 156,
+    "precision": 0.56,
+    "recall": 0.56,
+    "f1": 0.56
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "runs": [
+    {
+      "seed": 42,
+      "lr_cutoff": 0.74,
+      "transformer_cutoff": 0.74,
+      "train": {
+        "transformer": {
+          "tp": 479,
+          "fp": 21,
+          "tn": 5847,
+          "fn": 172,
+          "accuracy": 0.970394,
+          "precision": 0.958,
+          "recall": 0.735791,
+          "f1": 0.83232,
+          "end_to_end_recall": 0.735791,
+          "end_to_end_f1": 0.83232
+        },
+        "logistic": {
+          "tp": 444,
+          "fp": 28,
+          "tn": 5840,
+          "fn": 207,
+          "accuracy": 0.963952,
+          "precision": 0.940678,
+          "recall": 0.682028,
+          "f1": 0.790739,
+          "end_to_end_recall": 0.682028,
+          "end_to_end_f1": 0.790739
+        }
+      },
+      "validation": {
+        "transformer": {
+          "tp": 161,
+          "fp": 3,
+          "tn": 1941,
+          "fn": 55,
+          "accuracy": 0.973148,
+          "precision": 0.981707,
+          "recall": 0.74537,
+          "f1": 0.847368,
+          "end_to_end_recall": 0.74537,
+          "end_to_end_f1": 0.847368
+        },
+        "logistic": {
+          "tp": 153,
+          "fp": 4,
+          "tn": 1940,
+          "fn": 63,
+          "accuracy": 0.968981,
+          "precision": 0.974522,
+          "recall": 0.708333,
+          "f1": 0.820375,
+          "end_to_end_recall": 0.708333,
+          "end_to_end_f1": 0.820375
+        }
+      },
+      "missed_by_search": 0,
+      "test": {
+        "transformer": {
+          "tp": 161,
+          "fp": 3,
+          "tn": 1923,
+          "fn": 53,
+          "accuracy": 0.973832,
+          "precision": 0.981707,
+          "recall": 0.752336,
+          "f1": 0.851852,
+          "end_to_end_recall": 0.752336,
+          "end_to_end_f1": 0.851852
+        },
+        "logistic": {
+          "tp": 147,
+          "fp": 3,
+          "tn": 1923,
+          "fn": 67,
+          "accuracy": 0.96729,
+          "precision": 0.98,
+          "recall": 0.686916,
+          "f1": 0.807692,
+          "end_to_end_recall": 0.686916,
+          "end_to_end_f1": 0.807692
+        },
+        "cmptr": {
+          "tp": 207,
+          "fp": 602,
+          "tn": 1324,
+          "fn": 7,
+          "accuracy": 0.715421,
+          "precision": 0.255871,
+          "recall": 0.96729,
+          "f1": 0.404692,
+          "end_to_end_recall": 0.96729,
+          "end_to_end_f1": 0.404692
+        },
+        "jaccard": {
+          "tp": 166,
+          "fp": 98,
+          "tn": 1828,
+          "fn": 48,
+          "accuracy": 0.931776,
+          "precision": 0.628788,
+          "recall": 0.775701,
+          "f1": 0.694561,
+          "end_to_end_recall": 0.775701,
+          "end_to_end_f1": 0.694561
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "lr_cutoff": 0.43,
+      "transformer_cutoff": 0.46,
+      "train": {
+        "transformer": {
+          "tp": 477,
+          "fp": 25,
+          "tn": 5838,
+          "fn": 174,
+          "accuracy": 0.96945,
+          "precision": 0.950199,
+          "recall": 0.732719,
+          "f1": 0.827407,
+          "end_to_end_recall": 0.732719,
+          "end_to_end_f1": 0.827407
+        },
+        "logistic": {
+          "tp": 497,
+          "fp": 64,
+          "tn": 5799,
+          "fn": 154,
+          "accuracy": 0.966534,
+          "precision": 0.885918,
+          "recall": 0.763441,
+          "f1": 0.820132,
+          "end_to_end_recall": 0.763441,
+          "end_to_end_f1": 0.820132
+        }
+      },
+      "validation": {
+        "transformer": {
+          "tp": 166,
+          "fp": 0,
+          "tn": 1962,
+          "fn": 52,
+          "accuracy": 0.976147,
+          "precision": 1.0,
+          "recall": 0.761468,
+          "f1": 0.864583,
+          "end_to_end_recall": 0.761468,
+          "end_to_end_f1": 0.864583
+        },
+        "logistic": {
+          "tp": 163,
+          "fp": 5,
+          "tn": 1957,
+          "fn": 55,
+          "accuracy": 0.972477,
+          "precision": 0.970238,
+          "recall": 0.747706,
+          "f1": 0.84456,
+          "end_to_end_recall": 0.747706,
+          "end_to_end_f1": 0.84456
+        }
+      },
+      "missed_by_search": 0,
+      "test": {
+        "transformer": {
+          "tp": 161,
+          "fp": 3,
+          "tn": 1905,
+          "fn": 51,
+          "accuracy": 0.974528,
+          "precision": 0.981707,
+          "recall": 0.759434,
+          "f1": 0.856383,
+          "end_to_end_recall": 0.759434,
+          "end_to_end_f1": 0.856383
+        },
+        "logistic": {
+          "tp": 161,
+          "fp": 4,
+          "tn": 1904,
+          "fn": 51,
+          "accuracy": 0.974057,
+          "precision": 0.975758,
+          "recall": 0.759434,
+          "f1": 0.854111,
+          "end_to_end_recall": 0.759434,
+          "end_to_end_f1": 0.854111
+        },
+        "cmptr": {
+          "tp": 207,
+          "fp": 555,
+          "tn": 1353,
+          "fn": 5,
+          "accuracy": 0.735849,
+          "precision": 0.271654,
+          "recall": 0.976415,
+          "f1": 0.425051,
+          "end_to_end_recall": 0.976415,
+          "end_to_end_f1": 0.425051
+        },
+        "jaccard": {
+          "tp": 136,
+          "fp": 54,
+          "tn": 1854,
+          "fn": 76,
+          "accuracy": 0.938679,
+          "precision": 0.715789,
+          "recall": 0.641509,
+          "f1": 0.676617,
+          "end_to_end_recall": 0.641509,
+          "end_to_end_f1": 0.676617
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "lr_cutoff": 0.79,
+      "transformer_cutoff": 0.4,
+      "train": {
+        "transformer": {
+          "tp": 475,
+          "fp": 18,
+          "tn": 5822,
+          "fn": 173,
+          "accuracy": 0.970561,
+          "precision": 0.963489,
+          "recall": 0.733025,
+          "f1": 0.832603,
+          "end_to_end_recall": 0.733025,
+          "end_to_end_f1": 0.832603
+        },
+        "logistic": {
+          "tp": 436,
+          "fp": 20,
+          "tn": 5820,
+          "fn": 212,
+          "accuracy": 0.964242,
+          "precision": 0.95614,
+          "recall": 0.67284,
+          "f1": 0.789855,
+          "end_to_end_recall": 0.67284,
+          "end_to_end_f1": 0.789855
+        }
+      },
+      "validation": {
+        "transformer": {
+          "tp": 159,
+          "fp": 4,
+          "tn": 1958,
+          "fn": 59,
+          "accuracy": 0.971101,
+          "precision": 0.97546,
+          "recall": 0.729358,
+          "f1": 0.834646,
+          "end_to_end_recall": 0.729358,
+          "end_to_end_f1": 0.834646
+        },
+        "logistic": {
+          "tp": 149,
+          "fp": 4,
+          "tn": 1958,
+          "fn": 69,
+          "accuracy": 0.966514,
+          "precision": 0.973856,
+          "recall": 0.683486,
+          "f1": 0.803235,
+          "end_to_end_recall": 0.683486,
+          "end_to_end_f1": 0.803235
+        }
+      },
+      "missed_by_search": 0,
+      "test": {
+        "transformer": {
+          "tp": 147,
+          "fp": 3,
+          "tn": 1932,
+          "fn": 68,
+          "accuracy": 0.966977,
+          "precision": 0.98,
+          "recall": 0.683721,
+          "f1": 0.805479,
+          "end_to_end_recall": 0.683721,
+          "end_to_end_f1": 0.805479
+        },
+        "logistic": {
+          "tp": 137,
+          "fp": 3,
+          "tn": 1932,
+          "fn": 78,
+          "accuracy": 0.962326,
+          "precision": 0.978571,
+          "recall": 0.637209,
+          "f1": 0.771831,
+          "end_to_end_recall": 0.637209,
+          "end_to_end_f1": 0.771831
+        },
+        "cmptr": {
+          "tp": 203,
+          "fp": 606,
+          "tn": 1329,
+          "fn": 12,
+          "accuracy": 0.712558,
+          "precision": 0.250927,
+          "recall": 0.944186,
+          "f1": 0.396484,
+          "end_to_end_recall": 0.944186,
+          "end_to_end_f1": 0.396484
+        },
+        "jaccard": {
+          "tp": 143,
+          "fp": 56,
+          "tn": 1879,
+          "fn": 72,
+          "accuracy": 0.940465,
+          "precision": 0.718593,
+          "recall": 0.665116,
+          "f1": 0.690821,
+          "end_to_end_recall": 0.665116,
+          "end_to_end_f1": 0.690821
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "lr_cutoff": 0.38,
+      "transformer_cutoff": 0.27,
+      "train": {
+        "transformer": {
+          "tp": 526,
+          "fp": 89,
+          "tn": 5786,
+          "fn": 126,
+          "accuracy": 0.96706,
+          "precision": 0.855285,
+          "recall": 0.806748,
+          "f1": 0.830308,
+          "end_to_end_recall": 0.806748,
+          "end_to_end_f1": 0.830308
+        },
+        "logistic": {
+          "tp": 497,
+          "fp": 67,
+          "tn": 5808,
+          "fn": 155,
+          "accuracy": 0.965987,
+          "precision": 0.881206,
+          "recall": 0.76227,
+          "f1": 0.817434,
+          "end_to_end_recall": 0.76227,
+          "end_to_end_f1": 0.817434
+        }
+      },
+      "validation": {
+        "transformer": {
+          "tp": 172,
+          "fp": 6,
+          "tn": 1938,
+          "fn": 44,
+          "accuracy": 0.976852,
+          "precision": 0.966292,
+          "recall": 0.796296,
+          "f1": 0.873096,
+          "end_to_end_recall": 0.796296,
+          "end_to_end_f1": 0.873096
+        },
+        "logistic": {
+          "tp": 164,
+          "fp": 6,
+          "tn": 1938,
+          "fn": 52,
+          "accuracy": 0.973148,
+          "precision": 0.964706,
+          "recall": 0.759259,
+          "f1": 0.849741,
+          "end_to_end_recall": 0.759259,
+          "end_to_end_f1": 0.849741
+        }
+      },
+      "missed_by_search": 0,
+      "test": {
+        "transformer": {
+          "tp": 184,
+          "fp": 5,
+          "tn": 1912,
+          "fn": 29,
+          "accuracy": 0.984038,
+          "precision": 0.973545,
+          "recall": 0.86385,
+          "f1": 0.915423,
+          "end_to_end_recall": 0.86385,
+          "end_to_end_f1": 0.915423
+        },
+        "logistic": {
+          "tp": 174,
+          "fp": 5,
+          "tn": 1912,
+          "fn": 39,
+          "accuracy": 0.979343,
+          "precision": 0.972067,
+          "recall": 0.816901,
+          "f1": 0.887755,
+          "end_to_end_recall": 0.816901,
+          "end_to_end_f1": 0.887755
+        },
+        "cmptr": {
+          "tp": 208,
+          "fp": 563,
+          "tn": 1354,
+          "fn": 5,
+          "accuracy": 0.733333,
+          "precision": 0.26978,
+          "recall": 0.976526,
+          "f1": 0.422764,
+          "end_to_end_recall": 0.976526,
+          "end_to_end_f1": 0.422764
+        },
+        "jaccard": {
+          "tp": 158,
+          "fp": 57,
+          "tn": 1860,
+          "fn": 55,
+          "accuracy": 0.947418,
+          "precision": 0.734884,
+          "recall": 0.741784,
+          "f1": 0.738318,
+          "end_to_end_recall": 0.741784,
+          "end_to_end_f1": 0.738318
+        }
+      }
+    },
+    {
+      "seed": 46,
+      "lr_cutoff": 0.88,
+      "transformer_cutoff": 0.86,
+      "train": {
+        "transformer": {
+          "tp": 415,
+          "fp": 12,
+          "tn": 5825,
+          "fn": 233,
+          "accuracy": 0.962221,
+          "precision": 0.971897,
+          "recall": 0.640432,
+          "f1": 0.772093,
+          "end_to_end_recall": 0.640432,
+          "end_to_end_f1": 0.772093
+        },
+        "logistic": {
+          "tp": 389,
+          "fp": 11,
+          "tn": 5826,
+          "fn": 259,
+          "accuracy": 0.958365,
+          "precision": 0.9725,
+          "recall": 0.600309,
+          "f1": 0.742366,
+          "end_to_end_recall": 0.600309,
+          "end_to_end_f1": 0.742366
+        }
+      },
+      "validation": {
+        "transformer": {
+          "tp": 142,
+          "fp": 7,
+          "tn": 1928,
+          "fn": 73,
+          "accuracy": 0.962791,
+          "precision": 0.95302,
+          "recall": 0.660465,
+          "f1": 0.78022,
+          "end_to_end_recall": 0.660465,
+          "end_to_end_f1": 0.78022
+        },
+        "logistic": {
+          "tp": 120,
+          "fp": 1,
+          "tn": 1934,
+          "fn": 95,
+          "accuracy": 0.955349,
+          "precision": 0.991736,
+          "recall": 0.55814,
+          "f1": 0.714286,
+          "end_to_end_recall": 0.55814,
+          "end_to_end_f1": 0.714286
+        }
+      },
+      "missed_by_search": 0,
+      "test": {
+        "transformer": {
+          "tp": 151,
+          "fp": 10,
+          "tn": 1952,
+          "fn": 67,
+          "accuracy": 0.964679,
+          "precision": 0.937888,
+          "recall": 0.692661,
+          "f1": 0.796834,
+          "end_to_end_recall": 0.692661,
+          "end_to_end_f1": 0.796834
+        },
+        "logistic": {
+          "tp": 143,
+          "fp": 4,
+          "tn": 1958,
+          "fn": 75,
+          "accuracy": 0.963761,
+          "precision": 0.972789,
+          "recall": 0.655963,
+          "f1": 0.783562,
+          "end_to_end_recall": 0.655963,
+          "end_to_end_f1": 0.783562
+        },
+        "cmptr": {
+          "tp": 208,
+          "fp": 640,
+          "tn": 1322,
+          "fn": 10,
+          "accuracy": 0.701835,
+          "precision": 0.245283,
+          "recall": 0.954128,
+          "f1": 0.390244,
+          "end_to_end_recall": 0.954128,
+          "end_to_end_f1": 0.390244
+        },
+        "jaccard": {
+          "tp": 173,
+          "fp": 136,
+          "tn": 1826,
+          "fn": 45,
+          "accuracy": 0.916972,
+          "precision": 0.559871,
+          "recall": 0.793578,
+          "f1": 0.656546,
+          "end_to_end_recall": 0.793578,
+          "end_to_end_f1": 0.656546
+        }
+      }
+    }
+  ],
+  "mean": {
+    "transformer": {
+      "accuracy": 0.972811,
+      "precision": 0.970969,
+      "recall": 0.7504,
+      "f1": 0.845194,
+      "end_to_end_recall": 0.7504,
+      "end_to_end_f1": 0.845194
+    },
+    "logistic": {
+      "accuracy": 0.969355,
+      "precision": 0.975837,
+      "recall": 0.711285,
+      "f1": 0.82099,
+      "end_to_end_recall": 0.711285,
+      "end_to_end_f1": 0.82099
+    },
+    "cmptr": {
+      "accuracy": 0.719799,
+      "precision": 0.258703,
+      "recall": 0.963709,
+      "f1": 0.407847,
+      "end_to_end_recall": 0.963709,
+      "end_to_end_f1": 0.407847
+    },
+    "jaccard": {
+      "accuracy": 0.935062,
+      "precision": 0.671585,
+      "recall": 0.723538,
+      "f1": 0.691373,
+      "end_to_end_recall": 0.723538,
+      "end_to_end_f1": 0.691373
+    }
+  },
+  "notes": "Five overlapping product-group splits. Accuracy is for retrieved pairs only. End-to-end recall and F1 count retrieval misses as false negatives."
+}
