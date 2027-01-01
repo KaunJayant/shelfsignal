@@ -1,53 +1,62 @@
 # ShelfSignal
 
-ShelfSignal helps a small online seller answer “Should I change my price?” Enter your product name, selling price, cost and currency. Add other stores' offers by public product link, manual entry or CSV. Confirm matching items, then see an advisory price and a short reason. Offers that have not been confirmed are excluded from the calculation.
+ShelfSignal helps small online sellers compare prices for the same product and see a suggested price that respects their costs and pricing rules.
 
-## Start
+## [Try the live demo](https://shelfsignal-tesi.onrender.com/)
 
-Use Python 3.13.
+Choose **Try a sample** to explore the full flow without uploading data. Review the suggested matches, select **Tick all likely matches**, then choose **Show suggested price**. The sample should suggest **$317.00**. The first visit can take a minute while the free service wakes up.
+
+The live demo uses fictional sample offers. You can also enter offers manually or import a CSV. Saved products stay in your browser. Link import and tracking are available in the local version.
+
+![ShelfSignal live landing page](docs/landing.png)
+
+## How it works
+
+1. **Enter your product.** Add your current price, cost and currency. Under Pricing rules and costs, set your minimum margin, maximum change, marketplace fee, shipping and GST.
+2. **Add competitor offers.** Enter offers manually or import a CSV. The local version can also fetch supported public product links.
+3. **Confirm matches.** ShelfSignal scores product titles with its Web Link model. Only offers you confirm can affect the result. It then shows a suggested price, estimated margin, estimated profit and any excluded offers.
+
+The result is advisory. ShelfSignal does not change your storefront prices. At least three distinct in-stock stores are required for a suggestion.
+
+![Offers in the live demo](docs/form.png)
+
+![Confirmed matches and the sample price result](docs/result.png)
+
+## Pricing estimate
+
+Selling price includes GST and product cost excludes GST. Estimated profit is:
+
+```text
+price - price × GST / (100 + GST) - price × fee / 100 - shipping - cost
+```
+
+Estimated margin is profit divided by price. The minimum price accounts for these inputs and your chosen margin.
+
+## Run locally
+
+Requires Python 3.13.
 
 ```sh
 python -m pip install -r requirements.txt
 python app.py
 ```
 
-Open http://127.0.0.1:8765/. “Check my price” starts with empty fields. “Try a sample” loads the bundled example and labels it as sample data.
+Open [localhost:8765](http://127.0.0.1:8765/) on the same computer. Local mode supports product-link import and tracking for supported public HTTPS pages. The scheduler checks tracked links while the app is running. Products and tracking data are stored in local SQLite files.
 
-1. Enter your product details. Set minimum margin and maximum price change under **Pricing rules** if the defaults of 25% and 10% do not fit.
-2. Add offers. A link works when a public HTTPS product page exposes supported structured data or metadata. Manual entry accepts a store, item name and price. CSV import uses `store,offer_title,offer_price,in_stock,currency`, UTF-8, up to 1 MB. All prices must use the selected currency.
-3. Confirm offers that are the same product. Leave different products unconfirmed. Select **Show suggested price**. At least three distinct in-stock stores are needed for a recommendation. “Track this link” stores a linked offer for daily checks while the local server is running.
+For CSV import, use UTF-8 columns `store,offer_title,offer_price,in_stock,currency`. All offers in a comparison must use the chosen currency. The live demo accepts up to 50 offers and a 100 KB CSV.
 
-“Tick all likely matches” is optional. It selects only in-stock offers marked likely by Web Link. Check the item names and variants yourself. Use **Back** to change inputs without losing offers. The result shows the price direction, change, estimated margin, stores used, and exclusions.
+## Public demo configuration
 
-Under **Pricing rules and costs**, optional marketplace fee, shipping and GST change the estimate. The selling price includes GST and the entered product cost excludes GST. Estimated profit is `P - P*g/(100+g) - P*fee/100 - shipping - cost`. Margin is estimated profit divided by `P`. These inputs affect the minimum price and recommendation.
+`render.yaml` configures a free Render service with `PUBLIC_DEMO=1`. In this mode, product saves use browser localStorage, tracking and link fetching are disabled, and server-side product storage is blocked. Clearing browser data removes saved demo products.
 
-Open **My products and tracked links** from the pricing flow to save, edit or delete local products. The action list uses current, successful tracked-link observations when at least three are available. Otherwise it labels estimates **based on saved prices** and shows when those prices were saved. It gives a reason when no price can be suggested. Tracked links can be paused, resumed or removed there. Data stays in local SQLite files in `.local/`.
-
-![Landing page](docs/landing.png)
-![Add competitor offers](docs/form.png)
-![Price result](docs/result.png)
-
-Web Link scores every submitted pair. A model score alone never includes an offer in the recommendation. The app does not change prices on a storefront. Your product and offer inputs are held while the page stays open. Tracked links persist in `.local/watch.db`.
-
-## Public demo on Render
-
-The included `render.yaml` defines a free web service with Python 3.13.5 and `PUBLIC_DEMO=1`. Connect the repository to Render and create a Blueprint from `render.yaml`. The service starts with `python app.py` and listens on Render's `PORT`.
-
-In demo mode, saved products stay in the visitor's browser using localStorage. Link import and tracking are disabled, and server-side product storage is unavailable. A visitor who clears browser data loses their saved products. The demo accepts up to 50 offers and CSV files up to 100 KB. Local mode remains the default and supports tracking in SQLite.
-
-## Verification
+## Tests and model documentation
 
 ```sh
 python -m pip install -r requirements-dev.txt
 python -m unittest -v
 python -m tests.replay
-node tests/browser.cjs
-node tests/layout.cjs
-node tests/demo-browser.cjs
 ```
 
-The browser checks require Playwright Core and Edge. Run the standard checks against the local server. The demo browser check expects `PUBLIC_DEMO=1` on port 8878. Model reports and reproduction details remain in `docs/experiments.md` and `matcher/`. Historical forecast experiments remain in `docs/forecast.md`. They are outside the seller interface.
+The browser checks are `tests/browser.cjs`, `tests/layout.cjs` and `tests/demo-browser.cjs`. They require Playwright Core, Edge and a running server. The demo browser check expects public-demo mode on port 8878.
 
-## License and model notes
-
-ShelfSignal is provided under the [MIT license](LICENSE). Font licenses are in `web/fonts/`. The [model documentation](matcher/README.md) and [experiments](docs/experiments.md) describe data sources and evaluation.
+See [model documentation](matcher/README.md) and [evaluation details](docs/experiments.md) for the methods, measured results and limitations. The project uses the [MIT license](LICENSE); font licenses are in `web/fonts/`.
